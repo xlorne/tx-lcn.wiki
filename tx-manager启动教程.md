@@ -82,7 +82,7 @@ endpoints:
 
 原理图:
 
-![ ](https://github.com/1991wangliang/tx-lcn/tree/master/tx-manager/readme/district.png)
+![ ](readme/123.jpg)
 
 1. 配置Redis集群
 
