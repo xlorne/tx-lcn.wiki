@@ -82,7 +82,7 @@ endpoints:
 
 原理图:
 
-![ ](readme/123.jpg)
+![ ](img/123.jpg)
 
 1. 配置Redis集群
 
