@@ -74,7 +74,7 @@ endpoints:
 
 3. 运行TxManagerApplication，然后访问`http://127.0.0.1:8761/index` 正常如下：
 
-![ ](readme/index.png)
+![ ](https://github.com/1991wangliang/tx-lcn/tree/master/tx-manager/readme/index.png)
 
 备注：启动过程中可能会发现一些异常，是由于eureka的启动顺序导致的，可以忽略。只要确保redis配置正确，且可访问index界面即可。
 
@@ -82,7 +82,7 @@ endpoints:
 
 原理图:
 
-![ ](readme/district.png)
+![ ](https://github.com/1991wangliang/tx-lcn/tree/master/tx-manager/readme/district.png)
 
 1. 配置Redis集群
 
