@@ -2,8 +2,8 @@
 **TxManager是LCN分布式事务框架的事务协调器，框架基于Netty做消息通讯，事务控制数据存储在Redis中。**
 
 
-tx-manager 安装包下载：
 
+安装包地址：
 [tx-manager.zip](http://pan.baidu.com/s/1c2rlFSs)
 
 ## 使用教程
