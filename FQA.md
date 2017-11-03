@@ -3,7 +3,7 @@
 
 启动过程中可能会发现一些异常，是由于eureka的启动顺序导致的，可以忽略。只要确保redis配置正确，且可访问index界面即可。
 
-2. TxManager服务使用自己的eureka服务发现吗？
+2. TxManager服务能不能使用自己搭建的eureka服务？
 
 可以的，不过需要调整一下TxManager代码。如下：
 
